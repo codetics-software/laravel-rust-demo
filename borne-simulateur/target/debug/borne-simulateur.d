@@ -1,0 +1,1 @@
+/Users/kvavelin/Documents/Projects/Codetics/youtube-long-format-production/demo/borne-simulateur/target/debug/borne-simulateur: /Users/kvavelin/Documents/Projects/Codetics/youtube-long-format-production/demo/borne-simulateur/src/main.rs

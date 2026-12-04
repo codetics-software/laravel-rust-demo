@@ -1,0 +1,12 @@
+/Users/kvavelin/Documents/Projects/Codetics/youtube-long-format-production/demo/axum-bornes/target/debug/build/serde/c34f3eae8c7d3a27/out/serde-c34f3eae8c7d3a27.d: /Users/kvavelin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/lib.rs /Users/kvavelin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/integer128.rs /Users/kvavelin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/mod.rs /Users/kvavelin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/de.rs /Users/kvavelin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/ser.rs /Users/kvavelin/Documents/Projects/Codetics/youtube-long-format-production/demo/axum-bornes/target/debug/build/serde/c39779d1ae706e5a/out/private.rs
+
+/Users/kvavelin/Documents/Projects/Codetics/youtube-long-format-production/demo/axum-bornes/target/debug/build/serde/c34f3eae8c7d3a27/out/libserde-c34f3eae8c7d3a27.rmeta: /Users/kvavelin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/lib.rs /Users/kvavelin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/integer128.rs /Users/kvavelin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/mod.rs /Users/kvavelin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/de.rs /Users/kvavelin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/ser.rs /Users/kvavelin/Documents/Projects/Codetics/youtube-long-format-production/demo/axum-bornes/target/debug/build/serde/c39779d1ae706e5a/out/private.rs
+
+/Users/kvavelin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/lib.rs:
+/Users/kvavelin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/integer128.rs:
+/Users/kvavelin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/mod.rs:
+/Users/kvavelin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/de.rs:
+/Users/kvavelin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/ser.rs:
+/Users/kvavelin/Documents/Projects/Codetics/youtube-long-format-production/demo/axum-bornes/target/debug/build/serde/c39779d1ae706e5a/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/kvavelin/Documents/Projects/Codetics/youtube-long-format-production/demo/axum-bornes/target/debug/build/serde/c39779d1ae706e5a/out

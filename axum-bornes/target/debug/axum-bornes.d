@@ -1,0 +1,1 @@
+/Users/kvavelin/Documents/Projects/Codetics/youtube-long-format-production/demo/axum-bornes/target/debug/axum-bornes: /Users/kvavelin/Documents/Projects/Codetics/youtube-long-format-production/demo/axum-bornes/src/main.rs
